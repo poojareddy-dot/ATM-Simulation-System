@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Simulation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>ATM SIMULATION SYSTEM</h1>
+        <h3>Welcome to Our ATM</h3>
+
+        <div id="login">
+            <h2>Login</h2>
+            <input type="password" id="pin" placeholder="Enter ATM PIN">
+            <button onclick="login()">Login</button>
+            <p id="message"></p>
+        </div>
+
+        <div id="menu" style="display:none;">
+            <h2>ATM Dashboard</h2>
+            <button onclick="checkBalance()">Check Balance</button>
+            <button onclick="deposit()">Deposit Money</button>
+            <button onclick="withdraw()">Withdraw Money</button>
+            <button onclick="changePin()">Change PIN</button>
+            <button onclick="logout()">Logout</button>
+            <h3 id="result"></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
